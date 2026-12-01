@@ -4,7 +4,7 @@ excerpt: Nürnberger Cross Cups erfolgreich gestartet
 date: 2026-11-30
 sport: radsport
 author: Stefan Böhm
-image: ''
+image: /images/uploads/_T9A1498.jpeg
 draft: true
 ---
 
