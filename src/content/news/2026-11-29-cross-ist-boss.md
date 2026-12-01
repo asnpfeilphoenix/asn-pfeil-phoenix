@@ -5,7 +5,7 @@ date: 2026-12-01
 sport: radsport
 author: Stefan Böhm
 image: /images/uploads/_T9A1498.jpeg
-draft: false
+draft: true
 ---
 
 Die Startveranstaltung des Nürnberger Cross Cups am vergangenen Wochenende ist mehr als gelungen. Das Team der Radsportabteilung hatte eine flowige, technisch anspruchsvolle mit vielen variablen Abschnitten aus allen Bereichen des Cyclocrosses (Schräghang, Treppenläufe, kurze knackige Anstiege, wechselnde Untergründe und Natur- bzw. künstliche Hürden) ausgestattete Strecke in den Radsportpark in Nürnberg Ziegelstein gezaubert. Dafür gab es viel Lob von den fast 120 Teilnehmern und ihren Mitreisenden. Ebenso die kurzen Wege Rennstrecke – Parkplatz – Umkleiden – Anmeldung sind wie die nun bis März stehenbleibende Renn- und Trainingsstrecke einzigartig im deutschen Radsport und wird auch in naher und ferner Zukunft Magnet für Sportler aus dem gesamten Crosssport sein.
