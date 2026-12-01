@@ -18,7 +18,7 @@ Mittelfränkische Meisterschaften
 
 An diesem Wochenende wurden erstmalig wieder die Meister Mittelfrankens im Radquerfeldein – so der eigentliche deutsche Begriff dieser Radsportdisziplin – gekürt. Eigens angefertigte Medaillen, Blumensträuße Sach- (Hobbyklassen) und Geldpreise (Lizenzklassen) sorgten bei zahlreichen Geehrten für glückliche Gesichter und die Zusage auf ein Wiederkommen. 
 
-Ergebnisse der einzelnen Rennklassen und die Mittelfränkischen Meister sind hier einzusehen...
+Ergebnisse der einzelnen Rennklassen und die Mittelfränkischen Meister sind [hier](https://onedrive.live.com/:x:/g/personal/24bd56ece2d4c232/IQDowzi0vHQNRrakZ9e4UxWGATJwECpx3xafLobAVuUDk_c?rtime=5Yfxd-xP30g&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3gvYy8yNGJkNTZlY2UyZDRjMjMyL0lRRG93emkwdkhRTlJyYWtaOWU0VXhXR0FUSndFQ3B4M3hhZkxvYkFWdVVEa19jP2U9THFtRXU2Jm5hdj1NVFZmZXpBd01EQXdNREF3TFRBd01ERXRNREF3TUMwd01EQXdMVEF3TURBd01EQXdNREF3TUgw) einzusehen...
 
 Zukunftsvisionen rund um den Crosssport
 
