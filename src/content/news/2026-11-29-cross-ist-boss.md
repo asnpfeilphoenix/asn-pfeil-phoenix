@@ -1,5 +1,5 @@
 ---
-title: Cross ist Boss
+title: Radquerfeldein in Ziegelstein
 excerpt: Nürnberger Cross Cups erfolgreich gestartet
 date: 2026-12-01
 sport: radsport
