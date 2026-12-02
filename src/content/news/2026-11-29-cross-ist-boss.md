@@ -4,7 +4,7 @@ excerpt: Nürnberger Cross Cups erfolgreich gestartet
 date: 2026-12-01
 sport: radsport
 author: Stefan Böhm
-image: /images/uploads/_T9A1498.jpeg
+image: /images/uploads/Lokalmatador Sebastian Geitner.jpg
 draft: false
 ---
 
